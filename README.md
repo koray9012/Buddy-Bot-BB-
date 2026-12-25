@@ -1,5 +1,5 @@
-                                  Engineer's friend Buddy bot (BB)
-<p align="center">By Koray.</p>   
+<p align="center">Engineer's friend Buddy bot (BB)</p>                             
+<p align="center">By Koray</p>   
 <p align="center">This text is centered.</p>
 ![image](https://raw.githubusercontent.com/koray9012/Buddy-Bot-BB-/refs/heads/main/20260815_213051.jpg)
 An interactive ESP32 workbench assistant featuring an onboard solder fume extractor fan, ESP32-CAM visual monitoring, sound-activated sequences, and expression animations. 
