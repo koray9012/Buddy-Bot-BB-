@@ -8,7 +8,7 @@
 #include "soc/rtc_cntl_reg.h"     
 
 // ==========================================
-// 📶 WI-FI ACCESS POINT & ESP-NOW CONFIG
+// WI-FI ACCESS POINT & ESP-NOW CONFIG
 // ==========================================
 const char* AP_SSID = "Helper-Robot-AP";
 const char* AP_PASS = "password123"; 
