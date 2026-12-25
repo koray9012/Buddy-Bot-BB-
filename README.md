@@ -1,5 +1,6 @@
 <p align="center">Engineer's friend Buddy bot (BB)</p>                             
 <p align="center">By Koray</p>   
+
 ![image](https://raw.githubusercontent.com/koray9012/Buddy-Bot-BB-/refs/heads/main/20260815_213051.jpg)
 An interactive ESP32 workbench assistant featuring an onboard solder fume extractor fan, ESP32-CAM visual monitoring, sound-activated sequences, and expression animations. 
 It brings personality to your workspace while driving up to clear soldering fumes on command so you don't look like you're working with just a plain piece of silicon.
